@@ -2,7 +2,8 @@
 
 int main(void){
 
-    printf("Hello world");
+    printf("Halloween is tomorrow");
 
     return 0;
 }
+
